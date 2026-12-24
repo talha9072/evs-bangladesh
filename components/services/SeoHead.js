@@ -1,6 +1,6 @@
 import Head from "next/head";
 import { localePath } from "@/lib/locale";
-import { branchTokens } from "@/lib/branches";
+import { branchTokens, interpolate } from "@/lib/branches";
 import { hreflangAlternates } from "@/lib/hreflang";
 import SiteTags from "@/components/common/SiteTags";
 
@@ -62,10 +62,7 @@ export default function SeoHead({
   image = OG_IMAGE_PATH,
 }) {
   const tokens = branchTokens(branch, cities, locale);
-  const fill = (s) =>
-    typeof s === "string"
-      ? s.replace(/\{\{(\w+)\}\}/g, (m, k) => (tokens[k] != null ? tokens[k] : m))
-      : s;
+  const fill = (s) => interpolate(s, tokens);
 
   const canonical = `${branch.site_url}${localePath(locale, path)}`;
   const seoTitle = fill(title);
