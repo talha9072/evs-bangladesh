@@ -153,7 +153,7 @@ export default function FranchisePitch({ locale = "en" }) {
 
         <p className="mt-10 text-sm text-content-muted">
           <a href={localePath(locale, "our-network")} className="text-brand-500 underline underline-offset-4">
-            {locale.startsWith("ar") ? "شبكة إي في إس" : "Where EVS already operates"}
+            {locale.startsWith("bn") ? "ইভিএস আজ কোথায় কাজ করে" : "Where EVS already operates"}
           </a>
         </p>
       </section>

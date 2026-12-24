@@ -6,7 +6,7 @@
   "en": {
     "intro": {
       "eyebrow": "EV service in Bangladesh",
-      "heading": "The parc is small today. That is about to change..",
+      "heading": "The parc is small today. That is about to change",
       "body": [
         "The BRTA counted 669 registered electric vehicles in May 2026 — a rounding error against the country's car population, and the reason we are not aware of an independent EV workshop here with high-voltage capability. The FY2026-27 budget, in force since July 2026, is what changes it: import tax on electric and plug-in hybrid cars cut, duty on imported chargers and charging equipment removed, and the burden on petrol and diesel cars pushed the other way.",
         "The effect is that the cars arrive before the people who can fix them do. BYD has sold here officially since 2024, but a manufacturer's own network covers its own cars — and says nothing about the imported, the out-of-warranty, and the brands with no local presence at all.",
@@ -16,7 +16,7 @@
 
     "brands": {
       "eyebrow": "Brands",
-      "heading": "The cars we are set up for..",
+      "heading": "The cars we are set up for",
       "body": "BYD is the brand with an official presence and the clearest run at this market. Around it sit the Chinese marques arriving through importers, the Japanese and Korean hybrids that have been here far longer, and a thin layer of European EVs. All of them need things a general workshop cannot do.",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "All brands we will cover"
@@ -24,7 +24,7 @@
 
     "charging": {
       "eyebrow": "Charging",
-      "heading": "Charging in Dhaka, honestly..",
+      "heading": "Charging in Dhaka, honestly",
       "body": [
         "Public charging barely exists. Reporting puts the number of approved public stations in the low tens with only a handful fully operational, almost all of them in Dhaka, against a government roadmap that talks about more than a thousand. The regulator has set a dedicated low-tension EV tariff, which matters — but a tariff is not a socket.",
         "So in practice the car charges at home, and that is where the real problem is. Most of Dhaka lives in flats without dedicated off-street parking, on a domestic connection sized for lights and fans. An EV added to that draws more, for longer, than anything else in the building. The failures we expect here are not exotic: an undersized supply, an earth that was never tested, and a charger installed by someone who had not seen one before."
@@ -38,7 +38,7 @@
 
     "areas": {
       "eyebrow": "Coverage",
-      "heading": "Dhaka first, and we will say why..",
+      "heading": "Dhaka first, and we will say why",
       "body": "Effectively every registered electric car in the country is in and around Dhaka, so that is where the first centre goes. Chattogram is roughly 250 km away and Sylhet about 240 — real markets, and the port city in particular is where a lot of what gets imported first lands. Neither is a drive you make for a diagnostic, so neither is served from Dhaka, and we are not going to claim otherwise.",
       "list": [
         "Dhaka — the first centre, and where effectively the whole parc is",
@@ -54,7 +54,7 @@
 
     "faqs": {
       "eyebrow": "Questions",
-      "heading": "Before you ask..",
+      "heading": "Before you ask",
       "items": [
         {
           "q": "Is EVS open in Bangladesh yet?",
@@ -87,7 +87,7 @@
   "bn": {
     "intro": {
       "eyebrow": "বাংলাদেশে ইভি সার্ভিস",
-      "heading": "গাড়ির সংখ্যা এখন কম। সেটা বদলাতে চলেছে..",
+      "heading": "গাড়ির সংখ্যা এখন কম। সেটা বদলাতে চলেছে",
       "body": [
         "বিআরটিএ-র হিসাবে ২০২৬ সালের মে পর্যন্ত নিবন্ধিত ইলেকট্রিক গাড়ির সংখ্যা ৬৬৯টি — দেশের মোট গাড়ির তুলনায় যা প্রায় শূন্য, আর এ কারণেই এখানে কেউ স্বাধীন ইভি ওয়ার্কশপ গড়েনি। জুলাই ২০২৬ থেকে কার্যকর ২০২৬-২৭ অর্থবছরের বাজেট এই ছবিটাই বদলে দিয়েছে: ইলেকট্রিক ও প্লাগ-ইন হাইব্রিড গাড়ির আমদানি কর বড় আকারে কমানো হয়েছে, আমদানি করা চার্জার ও চার্জিং সরঞ্জামের শুল্ক পুরোপুরি তুলে দেওয়া হয়েছে, আর পেট্রোল-ডিজেল গাড়ির করভার উল্টো দিকে বাড়ানো হয়েছে।",
         "এটা কার্যকর হলে গাড়ি আগে আসবে, আর সেগুলো যারা সারাতে পারে তারা পরে। বিওয়াইডি ২০২৪ সাল থেকে এখানে আনুষ্ঠানিকভাবে বিক্রি করছে এবং রানার ২০২৭ থেকে স্থানীয় সংযোজনের ঘোষণা দিয়েছে — কিন্তু কোনো প্রস্তুতকারকের নিজস্ব নেটওয়ার্ক কেবল তার নিজের গাড়িই দেখে। আমদানি করা গাড়ি, ওয়ারেন্টির বাইরে চলে যাওয়া গাড়ি, আর যেসব ব্র্যান্ডের এখানে কোনো উপস্থিতিই নেই — তাদের জন্য কিছু থাকে না।",
@@ -97,7 +97,7 @@
 
     "brands": {
       "eyebrow": "ব্র্যান্ড",
-      "heading": "যেসব গাড়ির জন্য আমরা প্রস্তুত হচ্ছি..",
+      "heading": "যেসব গাড়ির জন্য আমরা প্রস্তুত হচ্ছি",
       "body": "আনুষ্ঠানিক উপস্থিতি আর সবচেয়ে পরিষ্কার সুযোগ — দুটোই এখন বিওয়াইডি-র। তার চারপাশে আছে আমদানিকারকদের হাত ধরে আসা চীনা ব্র্যান্ডগুলো, অনেক আগে থেকেই থাকা জাপানি ও কোরিয়ান হাইব্রিড, আর পাতলা একটা স্তর ইউরোপীয় ইভি-র। এদের সবারই এমন কিছু দরকার যা সাধারণ ওয়ার্কশপ পারে না।",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "কেন্দ্র যেসব ব্র্যান্ড কভার করবে"
@@ -105,7 +105,7 @@
 
     "charging": {
       "eyebrow": "চার্জিং",
-      "heading": "ঢাকায় চার্জিং, সোজা কথায়..",
+      "heading": "ঢাকায় চার্জিং, সোজা কথায়",
       "body": [
         "পাবলিক চার্জিং প্রায় নেই বললেই চলে। প্রতিবেদনগুলো বলছে অনুমোদিত পাবলিক স্টেশনের সংখ্যা বিশের ঘরে, পুরোপুরি চালু আছে হাতে গোনা কয়েকটি, আর প্রায় সবই ঢাকায় — অথচ সরকারি রোডম্যাপে হাজারের বেশি স্টেশনের কথা বলা আছে। নিয়ন্ত্রক সংস্থা ইভি-র জন্য আলাদা নিম্ন-ভোল্টেজ ট্যারিফ ঠিক করেছে, যা গুরুত্বপূর্ণ — কিন্তু ট্যারিফ তো আর সকেট নয়।",
         "তাই বাস্তবে গাড়ি চার্জ হয় বাড়িতেই, আর আসল সমস্যাটা সেখানেই। ঢাকার বেশির ভাগ মানুষ ফ্ল্যাটে থাকেন, আলাদা পার্কিং নেই, আর বিদ্যুৎ সংযোগটা বানানো হয়েছিল বাতি আর ফ্যানের হিসাবে। সেই সংযোগে একটা ইভি যোগ হলে সে বাড়ির আর যেকোনো কিছুর চেয়ে বেশি বিদ্যুৎ টানে, অনেক বেশি সময় ধরে। এখানে আমরা যে সমস্যাগুলো দেখব বলে আশা করছি সেগুলো জটিল কিছু নয়: কম ক্ষমতার সংযোগ, কখনো পরীক্ষা না করা আর্থিং, আর এমন কারও লাগানো চার্জার যে আগে কখনো চার্জার দেখেনি।"
@@ -119,7 +119,7 @@
 
     "areas": {
       "eyebrow": "কভারেজ",
-      "heading": "আগে ঢাকা, আর কেন তা বলছি..",
+      "heading": "আগে ঢাকা, আর কেন তা বলছি",
       "body": "দেশের কার্যত সব নিবন্ধিত ইলেকট্রিক গাড়িই ঢাকা ও তার আশপাশে, তাই প্রথম কেন্দ্রটি সেখানেই। চট্টগ্রাম প্রায় ২৫০ কিলোমিটার দূরে আর সিলেট প্রায় ২৪০ — দুটোই সত্যিকারের বাজার, আর বন্দরনগরী চট্টগ্রামেই আমদানির বড় অংশ প্রথমে নামে। কোনোটিই এমন দূরত্ব নয় যা কেউ শুধু ডায়াগনস্টিকের জন্য পাড়ি দেবে, তাই ঢাকা থেকে সেগুলোর সেবা দেওয়া যায় না — আর আমরা উল্টোটা দাবি করব না।",
       "list": [
         "ঢাকা — প্রথম কেন্দ্র, আর কার্যত পুরো গাড়িবহরই এখানে",
@@ -135,7 +135,7 @@
 
     "faqs": {
       "eyebrow": "প্রশ্ন",
-      "heading": "জিজ্ঞেস করার আগে..",
+      "heading": "জিজ্ঞেস করার আগে",
       "items": [
         {
           "q": "ইভিএস বাংলাদেশ কি খুলেছে?",
