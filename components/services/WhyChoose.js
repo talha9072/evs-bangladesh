@@ -72,8 +72,8 @@ const COPY = {
   en: {
     heading: "Why Choose EVS?",
     expertise: {
-      title: "EV-Only Expertise",
-      text: "EVS works only on electric vehicles. Every service is built for EV systems, not adapted to them.",
+      title: "EV and Hybrid Expertise",
+      text: "EVS specialises in electric and hybrid cars. Every service is built for high-voltage systems, not adapted to them.",
     },
     diagnostics: {
       title: "Advanced Diagnostics & Tools",
@@ -93,7 +93,7 @@ const COPY = {
     heading: "لماذا تختار إي في إس؟",
     expertise: {
       title: "خبرة متخصصة في المركبات الكهربائية",
-      text: "نركز على المركبات الكهربائية. كل خدمة مصممة خصيصًا لأنظمة المركبات الكهربائية.",
+      text: "نتخصص في السيارات الكهربائية والهجينة. وكل خدمة مبنية لأنظمة الجهد العالي لا مُكيَّفة لها.",
     },
     diagnostics: {
       title: "تشخيص وأدوات متقدمة",
@@ -112,8 +112,8 @@ const COPY = {
   bn: {
     heading: "কেন EVS বেছে নেবেন?",
     expertise: {
-      title: "শুধু ইভি বিশেষজ্ঞতা",
-      text: "আমরা শুধু ইলেকট্রিক গাড়ি নিয়েই কাজ করি। প্রতিটি সার্ভিস ইভি সিস্টেমের জন্যই তৈরি।",
+      title: "ইভি ও হাইব্রিডে বিশেষজ্ঞতা",
+      text: "আমরা ইলেকট্রিক ও হাইব্রিড গাড়িতে বিশেষজ্ঞ। প্রতিটি সার্ভিস হাই-ভোল্টেজ সিস্টেমের জন্যই তৈরি।",
     },
     diagnostics: {
       title: "আধুনিক ডায়াগনস্টিক ও যন্ত্রপাতি",
